@@ -1,0 +1,45 @@
+# ============================================================
+# Panini Tracker .gitignore
+# ============================================================
+
+# --- Secrets & environment ---
+appsettings.Production.json
+appsettings.*.local.json
+.env.local
+.env.production
+.env.*.local
+
+# --- Build outputs ---
+Backend/publish/
+Backend/bin/
+Backend/obj/
+Frontend/build/
+Frontend/dist/
+
+# --- Node ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- .NET ---
+*.user
+*.suo
+.vs/
+*.swp
+
+# --- Logs ---
+logs/
+*.log
+stdout*.log
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- IDE ---
+.vscode/settings.json
+.idea/
+*.sublime-project
+*.sublime-workspace
